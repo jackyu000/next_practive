@@ -4,7 +4,7 @@ import type { Post } from "../../../../components/BlogCard"
 import { useParams, useRouter } from 'next/navigation'
 import { useEffect, useState } from 'react'
 
-export default function BlogPost({ params }: { params: { slug: string } }) {
+export default function BlogPost() {
     const router = useRouter()
     const { slug } = useParams() as { slug: string }
     const [post, setPost] = useState<Post>()
